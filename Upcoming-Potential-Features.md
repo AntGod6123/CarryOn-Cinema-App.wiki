@@ -8,6 +8,7 @@ Update Search and Sort to be more refined:
 
 Casting:
 * Airplay casting capability?
+* CarryOn Companion app for media sticks, such as Chromecast and Fire Sticks, for connecting to app for advanced features on the go.
 
 
 Metadata and images:
