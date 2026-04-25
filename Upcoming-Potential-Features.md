@@ -3,8 +3,11 @@ Update Search and Sort to be more refined:
 * Keyword Search?
 * Movies/TV Series/Collections filter by genre, rating, etc. 
 * Search or filter based on specific metadata: genre, rating, maybe actors, etc. 
-* There needs a dropdown under search bar that is associaed with Tab's different views, for Movies and Other it would be All, Playlists, and Collections, TV Series its nothing, Music its all the ones in the dropdown. 
+* There needs a dropdown under search bar that is associated with Tab's different views, for Movies and Other it would be All, Playlists, and Collections, TV Series its nothing, Music its all the ones in the dropdown. 
 
+Metadata and Image Scanning:
+* Visible completeness tracker
+* Ensure if multiple libraries created, that the system puts metadata/image fetching in queue.
 
 Casting:
 * Airplay casting capability?
@@ -71,8 +74,8 @@ Security:
 
 
 Users:
-* Users with accounts and Library access (this is resource dependent) Rule for number of users.
-* User rating setting.
+* Ability to change the phone's display based on the user and not defaulted to the admin/primary user.
+* 
 
 
 Backup:
